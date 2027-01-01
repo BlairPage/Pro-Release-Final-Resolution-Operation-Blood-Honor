@@ -83,7 +83,7 @@ The lowercase `assets` directory provides repository-level media storage. Unity 
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/Blairyfairy/PC-Mac-Xbox-Unity-Final-Execution-Resolution-Blood-Honor.git
+git clone https://github.com/BlairPage/PC-Mac-Xbox-Unity-Final-Execution-Resolution-Blood-Honor.git
 cd PC-Mac-Xbox-Unity-Final-Execution-Resolution-Blood-Honor
 ```
 
