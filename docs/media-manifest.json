@@ -1,0 +1,1125 @@
+{
+  "date": "2026-12-27",
+  "last_known_prepaid": 102397,
+  "completed_reported_credits": 99435.05165324747,
+  "completed_counts": {
+    "image": {
+      "count": 25,
+      "credits": 2673.672653247429
+    },
+    "music": {
+      "count": 23,
+      "credits": 45889.799999999996
+    },
+    "sfx": {
+      "count": 41,
+      "credits": 771.5895
+    },
+    "video": {
+      "count": 10,
+      "credits": 48475.15200000001
+    },
+    "voice": {
+      "count": 22,
+      "credits": 1624.8374999999994
+    }
+  },
+  "failed_cues": [
+    "cue-stealth",
+    "cue-alert",
+    "cue-hangar",
+    "final-credits-sting",
+    "briefing-anticipation",
+    "radar-lock-tick",
+    "waypoint-set-tick",
+    "shield-select-tick"
+  ],
+  "records": [
+    {
+      "key": "keyart",
+      "kind": "image",
+      "file": "assets/images/keyart.png",
+      "generation_id": "gvyWHyPs8gYC6JEIBQv2",
+      "credits": 95.17987378702047,
+      "model": "gpt-image-2.5-sunburst"
+    },
+    {
+      "key": "fleet",
+      "kind": "image",
+      "file": "assets/images/fleet.png",
+      "generation_id": "wMogaTW7pJUrEgoFbE2C",
+      "credits": 95.17987378702047,
+      "model": "gpt-image-2.5-sunburst"
+    },
+    {
+      "key": "warden",
+      "kind": "image",
+      "file": "assets/images/warden.png",
+      "generation_id": "cjPh4cssa1x5OHU5sEG6",
+      "credits": 95.17987378702047,
+      "model": "gpt-image-2.5-sunburst"
+    },
+    {
+      "key": "extraction",
+      "kind": "image",
+      "file": "assets/images/extraction.png",
+      "generation_id": "bIDi1izDpfAmvo2BA4iL",
+      "credits": 95.17987378702047,
+      "model": "gpt-image-2.5-sunburst"
+    },
+    {
+      "key": "menu",
+      "kind": "music",
+      "file": "assets/audio/elevenlabs/menu.mp3",
+      "generation_id": "XVPyXBlKjb9YOiss0e2s",
+      "credits": 449.9,
+      "duration": 135,
+      "model": "eleven_music_v2_5"
+    },
+    {
+      "key": "combat",
+      "kind": "music",
+      "file": "assets/audio/elevenlabs/combat.mp3",
+      "generation_id": "tVsWeSMzy0PFKORdcPg6",
+      "credits": 449.9,
+      "duration": 150,
+      "model": "eleven_music_v2_5"
+    },
+    {
+      "key": "warden-theme",
+      "kind": "music",
+      "file": "assets/audio/elevenlabs/warden-theme.mp3",
+      "generation_id": "NoIR0mqwZl5x4tDJcjNu",
+      "credits": 449.9,
+      "duration": 180,
+      "model": "eleven_music_v2_5"
+    },
+    {
+      "key": "absolution",
+      "kind": "music",
+      "file": "assets/audio/elevenlabs/absolution.mp3",
+      "generation_id": "6mD1pkXfbsGLfoFBJsSv",
+      "credits": 449.9,
+      "duration": 180,
+      "model": "eleven_music_v2_5"
+    },
+    {
+      "key": "plasma",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/plasma-1.mp3",
+      "generation_id": "ySBJokDlc4qHAF97Z1If",
+      "credits": 8.3325,
+      "duration": 0.48,
+      "model": "eleven_text_to_sound_v2"
+    },
+    {
+      "key": "plasma",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/plasma-2.mp3",
+      "generation_id": "iXSoCWa6cU09wPUDUVY8",
+      "credits": 8.3325,
+      "duration": 2,
+      "model": "eleven_text_to_sound_v2"
+    },
+    {
+      "key": "plasma",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/plasma-3.mp3",
+      "generation_id": "UMNaAkB5QEQZYe68tFQ1",
+      "credits": 8.3325,
+      "duration": 2,
+      "model": "eleven_text_to_sound_v2"
+    },
+    {
+      "key": "plasma",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/plasma-4.mp3",
+      "generation_id": "06TKEHIkVsKDgDywcSal",
+      "credits": 8.3325,
+      "duration": 2,
+      "model": "eleven_text_to_sound_v2"
+    },
+    {
+      "key": "gate",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/gate-1.mp3",
+      "generation_id": "lYgitJjuT07gYwlounWk",
+      "credits": 8.3325,
+      "duration": 2,
+      "model": "eleven_text_to_sound_v2"
+    },
+    {
+      "key": "gate",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/gate-2.mp3",
+      "generation_id": "nLqxByQMECtVwhyBF2sI",
+      "credits": 8.3325,
+      "duration": 1,
+      "model": "eleven_text_to_sound_v2"
+    },
+    {
+      "key": "gate",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/gate-3.mp3",
+      "generation_id": "GYtNv6Sj14vd9NmovKrG",
+      "credits": 8.3325,
+      "duration": 1,
+      "model": "eleven_text_to_sound_v2"
+    },
+    {
+      "key": "gate",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/gate-4.mp3",
+      "generation_id": "sje7yut9oS9DOkL3Ri8i",
+      "credits": 8.3325,
+      "duration": 3,
+      "model": "eleven_text_to_sound_v2"
+    },
+    {
+      "key": "detonation",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/detonation-1.mp3",
+      "generation_id": "ojzNBS78XmAebLBFN5Nf",
+      "credits": 8.3325,
+      "duration": 5,
+      "model": "eleven_text_to_sound_v2"
+    },
+    {
+      "key": "detonation",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/detonation-2.mp3",
+      "generation_id": "pLdSVZZq7Z4gM8cCrE33",
+      "credits": 8.3325,
+      "duration": 1,
+      "model": "eleven_text_to_sound_v2"
+    },
+    {
+      "key": "detonation",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/detonation-3.mp3",
+      "generation_id": "TJYLJdCEUeWCzdT9cHeE",
+      "credits": 8.3325,
+      "duration": 2,
+      "model": "eleven_text_to_sound_v2"
+    },
+    {
+      "key": "detonation",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/detonation-4.mp3",
+      "generation_id": "TSqWfWWHEVdFDue32Z2s",
+      "credits": 8.3325,
+      "duration": 4,
+      "model": "eleven_text_to_sound_v2"
+    },
+    {
+      "key": "shield",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/shield-1.mp3",
+      "generation_id": "2NlcwsK52sNesgOMPwmb",
+      "credits": 8.3325,
+      "duration": 3,
+      "model": "eleven_text_to_sound_v2"
+    },
+    {
+      "key": "shield",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/shield-2.mp3",
+      "generation_id": "IfeQwKTCrAcU4JVoUr39",
+      "credits": 8.3325,
+      "duration": 1,
+      "model": "eleven_text_to_sound_v2"
+    },
+    {
+      "key": "shield",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/shield-3.mp3",
+      "generation_id": "mTNeNSHEhy6BzEi0f92G",
+      "credits": 8.3325,
+      "duration": 2,
+      "model": "eleven_text_to_sound_v2"
+    },
+    {
+      "key": "shield",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/shield-4.mp3",
+      "generation_id": "N5DmkuUR5ENv9H0a0dGn",
+      "credits": 8.3325,
+      "duration": 2,
+      "model": "eleven_text_to_sound_v2"
+    },
+    {
+      "key": "mission-01",
+      "kind": "image",
+      "file": "assets/images/mission-01.png",
+      "generation_id": "EqBhUqVLwWQG4BWQY41j",
+      "credits": 95.17987378702047,
+      "model": "gpt-image-2.5-sunburst"
+    },
+    {
+      "key": "mission-02",
+      "kind": "image",
+      "file": "assets/images/mission-02.png",
+      "generation_id": "boSaICAiALKE58LuTcCv",
+      "credits": 95.17987378702047,
+      "model": "gpt-image-2.5-sunburst"
+    },
+    {
+      "key": "mission-03",
+      "kind": "image",
+      "file": "assets/images/mission-03.png",
+      "generation_id": "2xo47fgitceRjjpqu0t0",
+      "credits": 95.17987378702047,
+      "model": "gpt-image-2.5-sunburst"
+    },
+    {
+      "key": "mission-04",
+      "kind": "image",
+      "file": "assets/images/mission-04.png",
+      "generation_id": "LYUHdlaaxInNxZWsLVZs",
+      "credits": 95.17987378702047,
+      "model": "gpt-image-2.5-sunburst"
+    },
+    {
+      "key": "mission-05",
+      "kind": "image",
+      "file": "assets/images/mission-05.png",
+      "generation_id": "7viyvdVgURZQQvCYlZpR",
+      "credits": 95.17987378702047,
+      "model": "gpt-image-2.5-sunburst"
+    },
+    {
+      "key": "mission-06",
+      "kind": "image",
+      "file": "assets/images/mission-06.png",
+      "generation_id": "xJf6jdHXvQd6WdRSETZl",
+      "credits": 95.17987378702047,
+      "model": "gpt-image-2.5-sunburst"
+    },
+    {
+      "key": "mission-07",
+      "kind": "image",
+      "file": "assets/images/mission-07.png",
+      "generation_id": "EnUDbb7iS4sxF63jBYAM",
+      "credits": 95.17987378702047,
+      "model": "gpt-image-2.5-sunburst"
+    },
+    {
+      "key": "mission-08",
+      "kind": "image",
+      "file": "assets/images/mission-08.png",
+      "generation_id": "MbC2Wt2C0FumK9ZKdxyA",
+      "credits": 95.17987378702047,
+      "model": "gpt-image-2.5-sunburst"
+    },
+    {
+      "key": "mission-09",
+      "kind": "image",
+      "file": "assets/images/mission-09.png",
+      "generation_id": "TBXtwgBzgGaYf9fhLxGo",
+      "credits": 95.17987378702047,
+      "model": "gpt-image-2.5-sunburst"
+    },
+    {
+      "key": "alpha",
+      "kind": "image",
+      "file": "assets/images/alpha.png",
+      "generation_id": "T3NJVQE4Oktf9HEbvcMx",
+      "credits": 95.17987378702047,
+      "model": "gpt-image-2.5-sunburst"
+    },
+    {
+      "key": "beta",
+      "kind": "image",
+      "file": "assets/images/beta.png",
+      "generation_id": "OjnSFBhefNlZ850LYqJ5",
+      "credits": 95.17987378702047,
+      "model": "gpt-image-2.5-sunburst"
+    },
+    {
+      "key": "gamma",
+      "kind": "image",
+      "file": "assets/images/gamma.png",
+      "generation_id": "WbmlFqwwLfHImzREOJJZ",
+      "credits": 95.17987378702047,
+      "model": "gpt-image-2.5-sunburst"
+    },
+    {
+      "key": "delta",
+      "kind": "image",
+      "file": "assets/images/delta.png",
+      "generation_id": "KRsUrOXRfWxm0oFAbJQv",
+      "credits": 95.17987378702047,
+      "model": "gpt-image-2.5-sunburst"
+    },
+    {
+      "key": "trailer",
+      "kind": "video",
+      "file": "assets/media/trailer-clip.mp4",
+      "generation_id": "3TdxAko3qkrLAp4BbT46",
+      "credits": 4847.5152,
+      "duration": 8,
+      "model": "veo-3.1-generate-001"
+    },
+    {
+      "key": "collapse",
+      "kind": "video",
+      "file": "assets/media/collapse-clip.mp4",
+      "generation_id": "uwTOKkGHjvJfkOOoBJNS",
+      "credits": 4847.5152,
+      "duration": 8,
+      "model": "veo-3.1-generate-001"
+    },
+    {
+      "key": "launch",
+      "kind": "video",
+      "file": "assets/media/launch-clip.mp4",
+      "generation_id": "yb3EkPjGZaXCGBrMyoHd",
+      "credits": 4847.5152,
+      "duration": 8,
+      "model": "veo-3.1-generate-001"
+    },
+    {
+      "key": "score-01",
+      "kind": "music",
+      "file": "Unity/Assets/BloodOath/Resources/Audio/Remaster/score-01.mp3",
+      "generation_id": "AVygk76D410lesqUDG49",
+      "credits": 1799.6,
+      "duration": 240,
+      "model": "eleven_music_v2_5"
+    },
+    {
+      "key": "score-02",
+      "kind": "music",
+      "file": "Unity/Assets/BloodOath/Resources/Audio/Remaster/score-02.mp3",
+      "generation_id": "t2DaktdQzO4EYLr6wdPm",
+      "credits": 1799.6,
+      "duration": 240,
+      "model": "eleven_music_v2_5"
+    },
+    {
+      "key": "score-03",
+      "kind": "music",
+      "file": "Unity/Assets/BloodOath/Resources/Audio/Remaster/score-03.mp3",
+      "generation_id": "zXJZABeptP9AxNaDaTdZ",
+      "credits": 1799.6,
+      "duration": 240,
+      "model": "eleven_music_v2_5"
+    },
+    {
+      "key": "score-04",
+      "kind": "music",
+      "file": "Unity/Assets/BloodOath/Resources/Audio/Remaster/score-04.mp3",
+      "generation_id": "okHqCsHoDy8mggtWmREK",
+      "credits": 1799.6,
+      "duration": 240,
+      "model": "eleven_music_v2_5"
+    },
+    {
+      "key": "score-05",
+      "kind": "music",
+      "file": "Unity/Assets/BloodOath/Resources/Audio/Remaster/score-05.mp3",
+      "generation_id": "OAJjX2UDgt3TNmT8RUeB",
+      "credits": 1799.6,
+      "duration": 240,
+      "model": "eleven_music_v2_5"
+    },
+    {
+      "key": "score-06",
+      "kind": "music",
+      "file": "Unity/Assets/BloodOath/Resources/Audio/Remaster/score-06.mp3",
+      "generation_id": "GgKVqWRG5J0ZUyUrQLUC",
+      "credits": 1799.6,
+      "duration": 240,
+      "model": "eleven_music_v2_5"
+    },
+    {
+      "key": "score-07",
+      "kind": "music",
+      "file": "Unity/Assets/BloodOath/Resources/Audio/Remaster/score-07.mp3",
+      "generation_id": "RQvX93MigX8ETQK5kk0a",
+      "credits": 1799.6,
+      "duration": 240,
+      "model": "eleven_music_v2_5"
+    },
+    {
+      "key": "score-08",
+      "kind": "music",
+      "file": "Unity/Assets/BloodOath/Resources/Audio/Remaster/score-08.mp3",
+      "generation_id": "9oWcIlZLbEG5ZcUzuztH",
+      "credits": 1799.6,
+      "duration": 240,
+      "model": "eleven_music_v2_5"
+    },
+    {
+      "key": "score-09",
+      "kind": "music",
+      "file": "Unity/Assets/BloodOath/Resources/Audio/Remaster/score-09.mp3",
+      "generation_id": "zdUEQRNQXBJ85x7ENdHR",
+      "credits": 1799.6,
+      "duration": 240,
+      "model": "eleven_music_v2_5"
+    },
+    {
+      "key": "score-credits",
+      "kind": "music",
+      "file": "Unity/Assets/BloodOath/Resources/Audio/Remaster/score-credits.mp3",
+      "generation_id": "JMeXzwlB6V2ly4DqpxHJ",
+      "credits": 1799.6,
+      "duration": 240,
+      "model": "eleven_music_v2_5"
+    },
+    {
+      "key": "score-alpha",
+      "kind": "music",
+      "file": "Unity/Assets/BloodOath/Resources/Audio/Remaster/score-alpha.mp3",
+      "generation_id": "r8qGDfktIHDcFtwr5Ic7",
+      "credits": 1799.6,
+      "duration": 240,
+      "model": "eleven_music_v2_5"
+    },
+    {
+      "key": "score-beta",
+      "kind": "music",
+      "file": "Unity/Assets/BloodOath/Resources/Audio/Remaster/score-beta.mp3",
+      "generation_id": "jXjSjPfsvBvciUrwGoS0",
+      "credits": 1799.6,
+      "duration": 240,
+      "model": "eleven_music_v2_5"
+    },
+    {
+      "key": "score-gamma",
+      "kind": "music",
+      "file": "Unity/Assets/BloodOath/Resources/Audio/Remaster/score-gamma.mp3",
+      "generation_id": "tLxIy6WgrYzCmxoDT1ma",
+      "credits": 1799.6,
+      "duration": 240,
+      "model": "eleven_music_v2_5"
+    },
+    {
+      "key": "score-delta",
+      "kind": "music",
+      "file": "Unity/Assets/BloodOath/Resources/Audio/Remaster/score-delta.mp3",
+      "generation_id": "u2AfLIs856FP7MIiVG0E",
+      "credits": 1799.6,
+      "duration": 240,
+      "model": "eleven_music_v2_5"
+    },
+    {
+      "key": "briefing-01",
+      "kind": "voice",
+      "file": "assets/audio/voice/briefing-01.mp3",
+      "generation_id": "31fofgd2RVzGMgPZbFeK",
+      "credits": 87.99119999999999,
+      "duration": 12.32,
+      "model": "eleven_v4"
+    },
+    {
+      "key": "briefing-01",
+      "kind": "voice",
+      "file": "assets/audio/voice/briefing-01-alternate-2.mp3",
+      "generation_id": "AOuE5RKtyJZNMnlfmuIG",
+      "credits": 87.99119999999999,
+      "duration": 12.4,
+      "model": "eleven_v4"
+    },
+    {
+      "key": "briefing-02",
+      "kind": "voice",
+      "file": "assets/audio/voice/briefing-02.mp3",
+      "generation_id": "zGnFcgbnVCKQRR8qobZg",
+      "credits": 72.9927,
+      "duration": 10.64,
+      "model": "eleven_v4"
+    },
+    {
+      "key": "briefing-02",
+      "kind": "voice",
+      "file": "assets/audio/voice/briefing-02-alternate-2.mp3",
+      "generation_id": "22m6KfaUlXc2XjDjXuFP",
+      "credits": 72.9927,
+      "duration": 10.72,
+      "model": "eleven_v4"
+    },
+    {
+      "key": "briefing-03",
+      "kind": "voice",
+      "file": "assets/audio/voice/briefing-03.mp3",
+      "generation_id": "IhQtrQm3zmI1BzTNnudn",
+      "credits": 66.49335,
+      "duration": 9.04,
+      "model": "eleven_v4"
+    },
+    {
+      "key": "briefing-03",
+      "kind": "voice",
+      "file": "assets/audio/voice/briefing-03-alternate-2.mp3",
+      "generation_id": "q9kKMbHXcsXxtlUBTHG3",
+      "credits": 66.49335,
+      "duration": 8.8,
+      "model": "eleven_v4"
+    },
+    {
+      "key": "briefing-04",
+      "kind": "voice",
+      "file": "assets/audio/voice/briefing-04.mp3",
+      "generation_id": "CA79dGNUXrBWC3q4As4Y",
+      "credits": 72.49275,
+      "duration": 9.04,
+      "model": "eleven_v4"
+    },
+    {
+      "key": "briefing-04",
+      "kind": "voice",
+      "file": "assets/audio/voice/briefing-04-alternate-2.mp3",
+      "generation_id": "pnffKePbiHIP68p5h6BR",
+      "credits": 72.49275,
+      "duration": 8.88,
+      "model": "eleven_v4"
+    },
+    {
+      "key": "briefing-05",
+      "kind": "voice",
+      "file": "assets/audio/voice/briefing-05.mp3",
+      "generation_id": "H4q6VUyOtAtvPKF2xArY",
+      "credits": 62.993700000000004,
+      "duration": 8.96,
+      "model": "eleven_v4"
+    },
+    {
+      "key": "briefing-05",
+      "kind": "voice",
+      "file": "assets/audio/voice/briefing-05-alternate-2.mp3",
+      "generation_id": "Wmlg6PY9iLZLFzP8rEtx",
+      "credits": 62.993700000000004,
+      "duration": 8.8,
+      "model": "eleven_v4"
+    },
+    {
+      "key": "briefing-06",
+      "kind": "voice",
+      "file": "assets/audio/voice/briefing-06.mp3",
+      "generation_id": "XEMhxRHD3V3z4mC9gckC",
+      "credits": 65.49345,
+      "duration": 9.36,
+      "model": "eleven_v4"
+    },
+    {
+      "key": "briefing-06",
+      "kind": "voice",
+      "file": "assets/audio/voice/briefing-06-alternate-2.mp3",
+      "generation_id": "WIf0i2iWJzYB7VtfRusk",
+      "credits": 65.49345,
+      "duration": 9.2,
+      "model": "eleven_v4"
+    },
+    {
+      "key": "briefing-07",
+      "kind": "voice",
+      "file": "assets/audio/voice/briefing-07.mp3",
+      "generation_id": "YB3lNlTqSpAS06Dc2BwO",
+      "credits": 64.49355,
+      "duration": 8.64,
+      "model": "eleven_v4"
+    },
+    {
+      "key": "briefing-07",
+      "kind": "voice",
+      "file": "assets/audio/voice/briefing-07-alternate-2.mp3",
+      "generation_id": "5oNGuz9UPkjcK9km14lu",
+      "credits": 64.49355,
+      "duration": 8.64,
+      "model": "eleven_v4"
+    },
+    {
+      "key": "briefing-08",
+      "kind": "voice",
+      "file": "assets/audio/voice/briefing-08.mp3",
+      "generation_id": "aU74HWh15ivord2CNae8",
+      "credits": 64.49355,
+      "duration": 10,
+      "model": "eleven_v4"
+    },
+    {
+      "key": "briefing-08",
+      "kind": "voice",
+      "file": "assets/audio/voice/briefing-08-alternate-2.mp3",
+      "generation_id": "VYeagsO4aW12PQpY9Xzg",
+      "credits": 64.49355,
+      "duration": 10.08,
+      "model": "eleven_v4"
+    },
+    {
+      "key": "briefing-09",
+      "kind": "voice",
+      "file": "assets/audio/voice/briefing-09.mp3",
+      "generation_id": "o7paGqfDxCxjHRLsxGjQ",
+      "credits": 85.99139999999998,
+      "duration": 11.36,
+      "model": "eleven_v4"
+    },
+    {
+      "key": "briefing-09",
+      "kind": "voice",
+      "file": "assets/audio/voice/briefing-09-alternate-2.mp3",
+      "generation_id": "r3ShAR1rqkR31egDuuiY",
+      "credits": 85.99139999999998,
+      "duration": 11.28,
+      "model": "eleven_v4"
+    },
+    {
+      "key": "briefing-victory",
+      "kind": "voice",
+      "file": "assets/audio/voice/briefing-victory.mp3",
+      "generation_id": "NDcLSsbyNAiEPQp9Z8Aa",
+      "credits": 68.49315,
+      "duration": 10.56,
+      "model": "eleven_v4"
+    },
+    {
+      "key": "briefing-victory",
+      "kind": "voice",
+      "file": "assets/audio/voice/briefing-victory-alternate-2.mp3",
+      "generation_id": "GMi2L3wQgy222U7hjLn5",
+      "credits": 68.49315,
+      "duration": 10.4,
+      "model": "eleven_v4"
+    },
+    {
+      "key": "trailer-voice",
+      "kind": "voice",
+      "file": "assets/audio/voice/trailer-voice.mp3",
+      "generation_id": "yqmhroa13bQinOpYuayD",
+      "credits": 100.48995000000001,
+      "duration": 17.36,
+      "model": "eleven_v4"
+    },
+    {
+      "key": "trailer-voice",
+      "kind": "voice",
+      "file": "assets/audio/voice/trailer-voice-alternate-2.mp3",
+      "generation_id": "ayz0sO0Jr8QN0Yl1zUjT",
+      "credits": 100.48995000000001,
+      "duration": 17.44,
+      "model": "eleven_v4"
+    },
+    {
+      "key": "mission-01",
+      "kind": "video",
+      "file": "assets/media/mission-01-clip.mp4",
+      "generation_id": "5PXmFW01lvcmZLSLVtmz",
+      "credits": 4847.5152,
+      "model": "veo-3.1-generate-001",
+      "duration": 8
+    },
+    {
+      "key": "mission-02",
+      "kind": "video",
+      "file": "assets/media/mission-02-clip.mp4",
+      "generation_id": "pP4w17yKw2vYn3HQsN1e",
+      "credits": 4847.5152,
+      "model": "veo-3.1-generate-001",
+      "duration": 8
+    },
+    {
+      "key": "mission-03",
+      "kind": "video",
+      "file": "assets/media/mission-03-clip.mp4",
+      "generation_id": "V3OcwJeJGpj8j1oNWCEy",
+      "credits": 4847.5152,
+      "model": "veo-3.1-generate-001",
+      "duration": 8
+    },
+    {
+      "key": "mission-04",
+      "kind": "video",
+      "file": "assets/media/mission-04-clip.mp4",
+      "generation_id": "Ogd2COKfGzppWZTqz2nD",
+      "credits": 4847.5152,
+      "model": "veo-3.1-generate-001",
+      "duration": 8
+    },
+    {
+      "key": "mission-05",
+      "kind": "video",
+      "file": "assets/media/mission-05-clip.mp4",
+      "generation_id": "VJUJ41X1UpEtieMD7sZS",
+      "credits": 4847.5152,
+      "model": "veo-3.1-generate-001",
+      "duration": 8
+    },
+    {
+      "key": "mission-06",
+      "kind": "video",
+      "file": "assets/media/mission-06-clip.mp4",
+      "generation_id": "KqkGyZcD6110RRywMZsl",
+      "credits": 4847.5152,
+      "model": "veo-3.1-generate-001",
+      "duration": 8
+    },
+    {
+      "key": "mission-08",
+      "kind": "video",
+      "file": "assets/media/mission-08-clip.mp4",
+      "generation_id": "2V1RGF78jOnZjK1fclA7",
+      "credits": 4847.5152,
+      "model": "veo-3.1-generate-001",
+      "duration": 8
+    },
+    {
+      "key": "suite-flight",
+      "kind": "music",
+      "file": "assets/audio/bonus/suite-flight.mp3",
+      "generation_id": "d4d3ThaZn6FvYzDFef4p",
+      "credits": 4499,
+      "model": "eleven_music_v2_5",
+      "duration": 600
+    },
+    {
+      "key": "suite-combat",
+      "kind": "music",
+      "file": "assets/audio/bonus/suite-combat.mp3",
+      "generation_id": "3I07fh8DU5KIHx5sclmJ",
+      "credits": 4499,
+      "model": "eleven_music_v2_5",
+      "duration": 600
+    },
+    {
+      "key": "suite-rescue",
+      "kind": "music",
+      "file": "assets/audio/bonus/suite-rescue.mp3",
+      "generation_id": "ljfcZb8CXAQu069zvP7c",
+      "credits": 4499,
+      "model": "eleven_music_v2_5",
+      "duration": 600
+    },
+    {
+      "key": "suite-extraction",
+      "kind": "music",
+      "file": "assets/audio/bonus/suite-extraction.mp3",
+      "generation_id": "h2XtJ8UoBv0MJQh2nFNG",
+      "credits": 4499,
+      "model": "eleven_music_v2_5",
+      "duration": 600
+    },
+    {
+      "key": "brand-emblem",
+      "kind": "image",
+      "file": "assets/brand/brand-emblem.png",
+      "generation_id": "dZwF8zTA943wkovIxITz",
+      "credits": 168.72382593,
+      "model": "gpt-image-2.5-sunburst"
+    },
+    {
+      "key": "brand-wordmark",
+      "kind": "image",
+      "file": "assets/brand/brand-wordmark.png",
+      "generation_id": "OEQ8ofYagOWodUiavC9F",
+      "credits": 168.72382593,
+      "model": "gpt-image-2.5-sunburst"
+    },
+    {
+      "key": "ui-icons",
+      "kind": "image",
+      "file": "assets/brand/ui-icons.png",
+      "generation_id": "lgetPyxrtT4xJUJOLqZM",
+      "credits": 168.72382593,
+      "model": "gpt-image-2.5-sunburst"
+    },
+    {
+      "key": "location-map",
+      "kind": "image",
+      "file": "assets/brand/location-map.png",
+      "generation_id": "xTNqebom1NLaBGRgxfil",
+      "credits": 95.17987378702047,
+      "model": "gpt-image-2.5-sunburst"
+    },
+    {
+      "key": "brand-splash",
+      "kind": "image",
+      "file": "assets/brand/brand-splash.png",
+      "generation_id": "xpKmlN5pyLSXNknJDtPh",
+      "credits": 168.72382593,
+      "model": "gpt-image-2.5-sunburst"
+    },
+    {
+      "key": "store-banner",
+      "kind": "image",
+      "file": "assets/brand/store-banner.png",
+      "generation_id": "7kw921j11DWSFWKu8zcw",
+      "credits": 95.17987378702047,
+      "model": "gpt-image-2.5-sunburst"
+    },
+    {
+      "key": "loading-art",
+      "kind": "image",
+      "file": "assets/brand/loading-art.png",
+      "generation_id": "9UesXiVhuRKVFaHa16EL",
+      "credits": 95.17987378702047,
+      "model": "gpt-image-2.5-sunburst"
+    },
+    {
+      "key": "station-diagram",
+      "kind": "image",
+      "file": "assets/brand/station-diagram.png",
+      "generation_id": "qqq6TNo5t1nbV2NS4gUB",
+      "credits": 95.17987378702047,
+      "model": "gpt-image-2.5-sunburst"
+    },
+    {
+      "key": "cue-escape",
+      "kind": "music",
+      "file": "assets/audio/bonus/cue-escape.mp3",
+      "generation_id": "fw9i28AilkOl9PofVcl4",
+      "credits": 899.8,
+      "model": "eleven_music_v2_5",
+      "duration": 120
+    },
+    {
+      "key": "engine-idle",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/engine-idle.mp3",
+      "generation_id": "dmWtBTraEXefIwR3xWR6",
+      "credits": 49.995000000000005,
+      "model": "eleven_text_to_sound_v2",
+      "duration": 30
+    },
+    {
+      "key": "engine-boost",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/engine-boost.mp3",
+      "generation_id": "B6ixrj7nAIMuAGIpcjrx",
+      "credits": 4.9995,
+      "model": "eleven_text_to_sound_v2",
+      "duration": 3
+    },
+    {
+      "key": "cloak-on",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/cloak-on.mp3",
+      "generation_id": "3czvixMNFtRN8azTyfvT",
+      "credits": 4.9995,
+      "model": "eleven_text_to_sound_v2",
+      "duration": 3
+    },
+    {
+      "key": "cloak-off",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/cloak-off.mp3",
+      "generation_id": "FFDvOraAgEj09mNey0Uh",
+      "credits": 4.9995,
+      "model": "eleven_text_to_sound_v2",
+      "duration": 3
+    },
+    {
+      "key": "pickup",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/pickup.mp3",
+      "generation_id": "dcA7wdNwZHhqGwm7jlLL",
+      "credits": 4.9995,
+      "model": "eleven_text_to_sound_v2",
+      "duration": 3
+    },
+    {
+      "key": "rescue",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/rescue.mp3",
+      "generation_id": "xfbITgh6c6SLiHh6kugm",
+      "credits": 4.9995,
+      "model": "eleven_text_to_sound_v2",
+      "duration": 3
+    },
+    {
+      "key": "target-lock",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/target-lock.mp3",
+      "generation_id": "GSct57b20WEVl713nI4k",
+      "credits": 4.9995,
+      "model": "eleven_text_to_sound_v2",
+      "duration": 3
+    },
+    {
+      "key": "warden-alarm",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/warden-alarm.mp3",
+      "generation_id": "VSbzohREfH4BOxk5dnEI",
+      "credits": 49.995000000000005,
+      "model": "eleven_text_to_sound_v2",
+      "duration": 30
+    },
+    {
+      "key": "rift-ambience",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/rift-ambience.mp3",
+      "generation_id": "GyPFRpYOuQRl5F4K23zW",
+      "credits": 49.995000000000005,
+      "model": "eleven_text_to_sound_v2",
+      "duration": 30
+    },
+    {
+      "key": "hangar-ambience",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/hangar-ambience.mp3",
+      "generation_id": "qVpYI0gAcpJK4oJHhaGY",
+      "credits": 49.995000000000005,
+      "model": "eleven_text_to_sound_v2",
+      "duration": 30
+    },
+    {
+      "key": "menu-confirm",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/menu-confirm.mp3",
+      "generation_id": "Nz55x2WIKmA0wgcX7dDm",
+      "credits": 4.9995,
+      "model": "eleven_text_to_sound_v2",
+      "duration": 3
+    },
+    {
+      "key": "menu-hover",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/menu-hover.mp3",
+      "generation_id": "oYcHhdS0AMAknpwvZmhh",
+      "credits": 4.9995,
+      "model": "eleven_text_to_sound_v2",
+      "duration": 3
+    },
+    {
+      "key": "mission-clear",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/mission-clear.mp3",
+      "generation_id": "SGkmbV4QR3SIzMU6thrF",
+      "credits": 4.9995,
+      "model": "eleven_text_to_sound_v2",
+      "duration": 3
+    },
+    {
+      "key": "portal-loop",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/portal-loop.mp3",
+      "generation_id": "nr3pnTqxx38pd8XgLp1C",
+      "credits": 49.995000000000005,
+      "model": "eleven_text_to_sound_v2",
+      "duration": 30
+    },
+    {
+      "key": "station-reactor-bed",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/station-reactor-bed.mp3",
+      "generation_id": "awCVG3WgFpR7syQvVFoQ",
+      "credits": 49.995000000000005,
+      "model": "eleven_text_to_sound_v2",
+      "duration": 30,
+      "title": "Station reactor bed"
+    },
+    {
+      "key": "shield-field-bed",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/shield-field-bed.mp3",
+      "generation_id": "bl76kmyTJ2Q1cPO4HxR8",
+      "credits": 49.995000000000005,
+      "model": "eleven_text_to_sound_v2",
+      "duration": 30,
+      "title": "Shield field bed"
+    },
+    {
+      "key": "command-radio-static",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/command-radio-static.mp3",
+      "generation_id": "rGA8YLeekYGLZ9TmEbhc",
+      "credits": 13.332,
+      "model": "eleven_text_to_sound_v2",
+      "duration": 8,
+      "title": "Command radio static"
+    },
+    {
+      "key": "crest-reveal",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/crest-reveal.mp3",
+      "generation_id": "ofMpKZu1UDr0dOLZggkI",
+      "credits": 8.3325,
+      "model": "eleven_text_to_sound_v2",
+      "duration": 5,
+      "title": "Crest reveal"
+    },
+    {
+      "key": "hangar-launch-door",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/hangar-launch-door.mp3",
+      "generation_id": "slibcnCzYMSUVWgCcXbS",
+      "credits": 33.33,
+      "model": "eleven_text_to_sound_v2",
+      "duration": 20,
+      "title": "Hangar launch door"
+    },
+    {
+      "key": "nebula-drift-bed",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/nebula-drift-bed.mp3",
+      "generation_id": "GyqbCL7Fn4FXrX0ohkfN",
+      "credits": 49.995000000000005,
+      "model": "eleven_text_to_sound_v2",
+      "duration": 30,
+      "title": "Nebula drift bed"
+    },
+    {
+      "key": "evacuation-beacon",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/evacuation-beacon.mp3",
+      "generation_id": "IcMlRmaUAwgCXUhVvOK3",
+      "credits": 13.332,
+      "model": "eleven_text_to_sound_v2",
+      "duration": 8,
+      "title": "Evacuation beacon"
+    },
+    {
+      "key": "warden-resonance-bed",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/warden-resonance-bed.mp3",
+      "generation_id": "cUw3lLSkZ3z0dMUUple9",
+      "credits": 49.995000000000005,
+      "model": "eleven_text_to_sound_v2",
+      "duration": 30,
+      "title": "Warden resonance bed"
+    },
+    {
+      "key": "frontier-wreckage-bed",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/frontier-wreckage-bed.mp3",
+      "generation_id": "iTSK37lRgnDWexanDhPR",
+      "credits": 49.995000000000005,
+      "model": "eleven_text_to_sound_v2",
+      "duration": 30,
+      "title": "Frontier wreckage bed"
+    },
+    {
+      "key": "tactical-contact",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/tactical-contact.mp3",
+      "generation_id": "VtjmSHDJ0i8AC716jklv",
+      "credits": 16.665,
+      "model": "eleven_text_to_sound_v2",
+      "duration": 10,
+      "title": "Tactical contact"
+    },
+    {
+      "key": "final-gate-confirm",
+      "kind": "sfx",
+      "file": "assets/audio/elevenlabs/final-gate-confirm.mp3",
+      "generation_id": "DSBO4szNgELT26q6JGXP",
+      "credits": 8.3325,
+      "model": "eleven_text_to_sound_v2",
+      "duration": 5,
+      "title": "Final gate confirmation"
+    }
+  ],
+  "notes": [
+    "Credits for completed generation records only. Failed cues report insufficient funds; no repeat attempts or top-ups. Actual balance not accessible. Failed price quotes not counted as debits.",
+    "Optimized MP3 and MP4 derivative files are included; full generation masters remain in ElevenLabs. A combined trailer and nine actual showcase renders are derived artifacts, not additional charged generations."
+  ],
+  "final_resolution": {
+    "additional_successful_effects": 11,
+    "additional_reported_credits": 343.29900000000004,
+    "provider_reported_remaining_credits": 0,
+    "provider_quota": 131000,
+    "verification": "The last three 1-credit generation requests were rejected with explicit zero remaining credits in ElevenLabs quota. No prepaid credits remain at the time this provider result was returned."
+  }
+}

@@ -1,0 +1,1 @@
+{"name":"BloodOath.Tests","rootNamespace":"BloodOath.Tests","references":["BloodOath.Runtime"],"includePlatforms":["Editor"],"optionalUnityReferences":["TestAssemblies"],"autoReferenced":false}

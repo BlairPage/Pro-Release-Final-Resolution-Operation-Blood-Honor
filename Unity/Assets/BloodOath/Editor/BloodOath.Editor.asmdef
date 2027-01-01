@@ -1,0 +1,1 @@
+{"name":"BloodOath.Editor","rootNamespace":"BloodOath.Editor","references":["BloodOath.Runtime"],"includePlatforms":["Editor"],"autoReferenced":true}

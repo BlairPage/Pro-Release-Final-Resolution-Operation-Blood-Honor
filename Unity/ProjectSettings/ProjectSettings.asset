@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 26
+  productGUID: 344d9e6b711e46feb8dfd3a7f87604b4
+  companyName: Blair Page
+  productName: Operation Blood Oath
+  defaultScreenWidth: 1920
+  defaultScreenHeight: 1080
+  defaultScreenWidthWeb: 1280
+  defaultScreenHeightWeb: 720
+  m_ActiveColorSpace: 1
+  m_StereoRenderingPath: 0
+  runInBackground: 0
+  resizableWindow: 1
+  fullscreenMode: 1
+  visibleInBackground: 0
+  bundleVersion: 0.9.0
+  activeInputHandler: 2
+  applicationIdentifier:
+    Standalone: com.blairpage.operationbloodoath

@@ -1,0 +1,112 @@
+[
+  {
+    "key": "station-reactor-bed",
+    "kind": "sfx",
+    "file": "assets/audio/elevenlabs/station-reactor-bed.mp3",
+    "generation_id": "awCVG3WgFpR7syQvVFoQ",
+    "credits": 49.995000000000005,
+    "model": "eleven_text_to_sound_v2",
+    "duration": 30,
+    "title": "Station reactor bed"
+  },
+  {
+    "key": "shield-field-bed",
+    "kind": "sfx",
+    "file": "assets/audio/elevenlabs/shield-field-bed.mp3",
+    "generation_id": "bl76kmyTJ2Q1cPO4HxR8",
+    "credits": 49.995000000000005,
+    "model": "eleven_text_to_sound_v2",
+    "duration": 30,
+    "title": "Shield field bed"
+  },
+  {
+    "key": "command-radio-static",
+    "kind": "sfx",
+    "file": "assets/audio/elevenlabs/command-radio-static.mp3",
+    "generation_id": "rGA8YLeekYGLZ9TmEbhc",
+    "credits": 13.332,
+    "model": "eleven_text_to_sound_v2",
+    "duration": 8,
+    "title": "Command radio static"
+  },
+  {
+    "key": "crest-reveal",
+    "kind": "sfx",
+    "file": "assets/audio/elevenlabs/crest-reveal.mp3",
+    "generation_id": "ofMpKZu1UDr0dOLZggkI",
+    "credits": 8.3325,
+    "model": "eleven_text_to_sound_v2",
+    "duration": 5,
+    "title": "Crest reveal"
+  },
+  {
+    "key": "hangar-launch-door",
+    "kind": "sfx",
+    "file": "assets/audio/elevenlabs/hangar-launch-door.mp3",
+    "generation_id": "slibcnCzYMSUVWgCcXbS",
+    "credits": 33.33,
+    "model": "eleven_text_to_sound_v2",
+    "duration": 20,
+    "title": "Hangar launch door"
+  },
+  {
+    "key": "nebula-drift-bed",
+    "kind": "sfx",
+    "file": "assets/audio/elevenlabs/nebula-drift-bed.mp3",
+    "generation_id": "GyqbCL7Fn4FXrX0ohkfN",
+    "credits": 49.995000000000005,
+    "model": "eleven_text_to_sound_v2",
+    "duration": 30,
+    "title": "Nebula drift bed"
+  },
+  {
+    "key": "evacuation-beacon",
+    "kind": "sfx",
+    "file": "assets/audio/elevenlabs/evacuation-beacon.mp3",
+    "generation_id": "IcMlRmaUAwgCXUhVvOK3",
+    "credits": 13.332,
+    "model": "eleven_text_to_sound_v2",
+    "duration": 8,
+    "title": "Evacuation beacon"
+  },
+  {
+    "key": "warden-resonance-bed",
+    "kind": "sfx",
+    "file": "assets/audio/elevenlabs/warden-resonance-bed.mp3",
+    "generation_id": "cUw3lLSkZ3z0dMUUple9",
+    "credits": 49.995000000000005,
+    "model": "eleven_text_to_sound_v2",
+    "duration": 30,
+    "title": "Warden resonance bed"
+  },
+  {
+    "key": "frontier-wreckage-bed",
+    "kind": "sfx",
+    "file": "assets/audio/elevenlabs/frontier-wreckage-bed.mp3",
+    "generation_id": "iTSK37lRgnDWexanDhPR",
+    "credits": 49.995000000000005,
+    "model": "eleven_text_to_sound_v2",
+    "duration": 30,
+    "title": "Frontier wreckage bed"
+  },
+  {
+    "key": "tactical-contact",
+    "kind": "sfx",
+    "file": "assets/audio/elevenlabs/tactical-contact.mp3",
+    "generation_id": "VtjmSHDJ0i8AC716jklv",
+    "credits": 16.665,
+    "model": "eleven_text_to_sound_v2",
+    "duration": 10,
+    "title": "Tactical contact"
+  },
+  {
+    "key": "final-gate-confirm",
+    "kind": "sfx",
+    "file": "assets/audio/elevenlabs/final-gate-confirm.mp3",
+    "generation_id": "DSBO4szNgELT26q6JGXP",
+    "credits": 8.3325,
+    "model": "eleven_text_to_sound_v2",
+    "duration": 5,
+    "title": "Final gate confirmation"
+  }
+]
